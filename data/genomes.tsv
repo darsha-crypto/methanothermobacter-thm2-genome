@@ -1,0 +1,7 @@
+kbase_ref	species	strain	assembly_accession	assembly_level	contigs	genome_size_bp	bioproject	note	kbase_gene_count
+194524/101/1	Methanothermobacter sp.	THM-2	GCA_009917665.1	Complete Genome	1	1697935	PRJNA562804	this study	1743
+194524/102/1	Methanothermobacter sp.	KEPCO-1	GCA_008033705.1	Complete Genome	1	1741029	PRJNA560152		1796
+194524/4/1	Methanothermobacter sp.	KEPCO-2	GCA_041228365.1	Complete Genome	1	1722552	PRJNA1138625		1770
+194524/105/1	Methanothermobacter marburgensis	Marburg	GCA_000145295.1	Complete Genome	2	1639135	PRJNA40103	type strain	1713
+194524/267/1	Methanothermobacter marburgensis	Clermont	GCA_041928885.1	Contig	6	1712416	PRJNA1044399		1834
+194524/129/1	Methanothermobacter sp.	THM-1	GCA_009914355.1	Complete Genome	1	1724502	PRJNA562797	outgroup	1761

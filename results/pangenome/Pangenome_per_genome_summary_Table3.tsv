@@ -1,0 +1,7 @@
+Genome	Assembly accession	KBase ref	Genes	Genes in homolog families	Genes not in homolog families (singletons)	Homolog families	Protein-coding genes in pangenome	Gene families	Core families	Accessory families	Singleton families (genome-specific)	Genes in singleton families
+Methanothermobacter sp. THM-2	GCA_009917665.1	194524/101/1	1743	1608	135	1591	1639	1622	1326	265	31	31
+Methanothermobacter sp. KEPCO-1	GCA_008033705.1	194524/102/1	1796	1741	55	1698	1772	1729	1326	363	40	49
+Methanothermobacter sp. KEPCO-2	GCA_041228365.1	194524/4/1	1770	1703	67	1666	1770	1733	1326	337	70	75
+Methanothermobacter marburgensis Marburg	GCA_000145295.1	194524/105/1	1713	1653	60	1632	1681	1660	1326	306	28	28
+Methanothermobacter marburgensis Clermont	GCA_041928885.1	194524/267/1	1834	1755	79	1727	1834	1806	1326	400	80	81
+Methanothermobacter sp. THM-1	GCA_009914355.1	194524/129/1	1761	1615	146	1595	1675	1655	1326	268	61	62

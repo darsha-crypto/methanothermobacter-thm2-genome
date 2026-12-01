@@ -1,0 +1,59 @@
+{
+ "families": 2127,
+ "classes": {
+  "core": 1326,
+  "accessory": 491,
+  "singleton": 310
+ },
+ "genes_total": 10371,
+ "per_genome": {
+  "Methanothermobacter sp. THM-2": {
+   "genes": 1639,
+   "fams": 1622,
+   "core": 1326,
+   "acc": 265,
+   "sing": 31,
+   "sing_genes": 31
+  },
+  "Methanothermobacter marburgensis Marburg": {
+   "genes": 1681,
+   "fams": 1660,
+   "core": 1326,
+   "acc": 306,
+   "sing": 28,
+   "sing_genes": 28
+  },
+  "Methanothermobacter sp. THM-1": {
+   "genes": 1675,
+   "fams": 1655,
+   "core": 1326,
+   "acc": 268,
+   "sing": 61,
+   "sing_genes": 62
+  },
+  "Methanothermobacter sp. KEPCO-2": {
+   "genes": 1770,
+   "fams": 1733,
+   "core": 1326,
+   "acc": 337,
+   "sing": 70,
+   "sing_genes": 75
+  },
+  "Methanothermobacter marburgensis Clermont": {
+   "genes": 1834,
+   "fams": 1806,
+   "core": 1326,
+   "acc": 400,
+   "sing": 80,
+   "sing_genes": 81
+  },
+  "Methanothermobacter sp. KEPCO-1": {
+   "genes": 1772,
+   "fams": 1729,
+   "core": 1326,
+   "acc": 363,
+   "sing": 40,
+   "sing_genes": 49
+  }
+ }
+}

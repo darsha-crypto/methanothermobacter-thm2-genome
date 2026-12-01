@@ -1,0 +1,45 @@
+module	gene	description	sp_THM-2	sp_KEPCO-1	sp_KEPCO-2	marburgensis_Marburg	marburgensis_Clermont	sp_THM-1
+CO_2 → methyl-H_4MPT	fwdA	Formyl-MFR dehydrogenase A	1	1	1	1	1	1
+CO_2 → methyl-H_4MPT	fwdB	Formyl-MFR dehydrogenase B (W)	1	1	1	1	1	1
+CO_2 → methyl-H_4MPT	fwdC	Formyl-MFR dehydrogenase C (W)	1	1	1	1	1	1
+CO_2 → methyl-H_4MPT	fwdD	Formyl-MFR dehydrogenase D (W)	1	1	1	1	1	1
+CO_2 → methyl-H_4MPT	fmdB	Formyl-MFR dehydrogenase B (Mo)	1	1	0	1	1	1
+CO_2 → methyl-H_4MPT	fmdC	Formyl-MFR dehydrogenase C/D (Mo)	1	1	0	1	1	1
+CO_2 → methyl-H_4MPT	ftr	Formyl-MFR:H_4MPT formyltransferase	1	1	1	1	1	1
+CO_2 → methyl-H_4MPT	mch	Methenyl-H_4MPT cyclohydrolase	1	1	1	1	1	1
+CO_2 → methyl-H_4MPT	mtd	F_{420}-dependent methylene-H_4MPT dehydrogenase	1	1	1	1	1	1
+CO_2 → methyl-H_4MPT	hmd	H_2-forming methylene-H_4MPT dehydrogenase	1	1	1	1	1	1
+CO_2 → methyl-H_4MPT	mer	Methylene-H_4MPT reductase	1	1	1	1	1	1
+Methyl transfer and methane formation	mtrA	Methyl-H_4MPT:CoM methyltransferase A	1	1	1	1	1	1
+Methyl transfer and methane formation	mtrB	Methyl-H_4MPT:CoM methyltransferase B	1	1	1	1	1	1
+Methyl transfer and methane formation	mtrC	Methyl-H_4MPT:CoM methyltransferase C	1	1	1	1	1	1
+Methyl transfer and methane formation	mtrD	Methyl-H_4MPT:CoM methyltransferase D	1	1	1	1	1	1
+Methyl transfer and methane formation	mtrE	Methyl-H_4MPT:CoM methyltransferase E	1	1	1	1	1	1
+Methyl transfer and methane formation	mtrF	Methyl-H_4MPT:CoM methyltransferase F	1	1	1	1	1	1
+Methyl transfer and methane formation	mtrG	Methyl-H_4MPT:CoM methyltransferase G	1	1	1	1	1	1
+Methyl transfer and methane formation	mtrH	Methyl-H_4MPT:CoM methyltransferase H	1	1	1	1	1	1
+Methyl transfer and methane formation	mcrA	Methyl-CoM reductase α	2	2	2	2	2	2
+Methyl transfer and methane formation	mcrB	Methyl-CoM reductase β	2	2	2	2	2	2
+Methyl transfer and methane formation	mcrG	Methyl-CoM reductase γ	2	2	2	2	2	2
+Methyl transfer and methane formation	mcrD	Methyl-CoM reductase operon protein D	2	2	2	2	2	2
+Methyl transfer and methane formation	mcrC	Methyl-CoM reductase operon protein C	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	frhA	F_{420}-reducing hydrogenase α	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	frhB	F_{420}-reducing hydrogenase β	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	frhG	F_{420}-reducing hydrogenase γ	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	mvhA	Methyl-viologen-reducing hydrogenase α	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	mvhG	Methyl-viologen-reducing hydrogenase γ	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	mvhD	Methyl-viologen-reducing hydrogenase δ	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	hdrA	Heterodisulfide reductase A	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	hdrB	Heterodisulfide reductase B	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	hdrC	Heterodisulfide reductase C	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	ehaO	Energy-converting hydrogenase A, large subunit	1	1	1	1	1	1
+Hydrogenases and heterodisulfide reductase	ehbN	Energy-converting hydrogenase B, large subunit	1	1	1	1	1	1
+ATP synthesis	atpA	A_1A_o ATP synthase A	1	1	1	1	1	1
+ATP synthesis	atpB	A_1A_o ATP synthase B	1	1	1	1	1	1
+Formate and N_2 utilization	fdhA	Formate dehydrogenase α	1	1	1	1	1	1
+Formate and N_2 utilization	fdhB	Formate dehydrogenase β	1	1	1	1	1	1
+Formate and N_2 utilization	nifH	Nitrogenase Fe protein	1	1	1	1	1	1
+Formate and N_2 utilization	nifD	Nitrogenase MoFe α	1	1	1	1	1	1
+Formate and N_2 utilization	nifK	Nitrogenase MoFe β	1	1	1	1	1	1
+Formate and N_2 utilization	nifE	FeMo-cofactor scaffold NifE	1	1	1	1	1	0
+Formate and N_2 utilization	nifB	FeMo-cofactor synthesis NifB	1	1	1	1	1	1
